@@ -1,0 +1,118 @@
+/* Colores llamativos para que se note el trabajo */
+body {
+    background-color: #FFD700; /* Un amarillo fuerte para que resalte */
+    font-family: 'Arial Black', sans-serif; /* Letra gruesa y grande */
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 50px; /* Letra muy grande */
+    color: #CC0000; /* Rojo vibrante */
+    text-shadow: 2px 2px #FFFFFF;
+}
+
+h2 {
+    font-size: 30px;
+    color: #00008B;
+}
+
+.imagen-contenedor img {
+    width: 80%; /* Imagen grande */
+    border: 10px solid white;
+    border-radius: 15px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+}
+
+.enlaces {
+    background-color: #FFFFFF;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+/* Estilo para tus 3 hipervínculos */
+.enlaces a {
+    font-size: 25px;
+    color: #FF4500;
+    text-decoration: underline;
+    display: block;
+    margin: 15px 0;
+}
+
+.enlaces a:hover {
+    color: #000000;
+    background-color: #FFFF00;
+}
+/* ==========================================
+   ESTILOS PARA EL BOTÓN Y EL RESUMEN
+   ========================================== */
+
+/* Esconde el cuadrito de check invisible */
+.control-check {
+    display: none;
+}
+
+/* Diseño del botón para mostrar la información */
+.boton-mostrar {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #28a745; /* Color verde */
+    color: white;
+    font-family: sans-serif;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin: 20px 0;
+    text-align: center;
+}
+
+/* Color un poco más oscuro al pasarle el mouse */
+.boton-mostrar:hover {
+    background-color: #218838;
+}
+
+/* Esconde el contenido del resumen al principio */
+.contenido-oculto {
+    display: none;
+}
+
+/* TRUCO: Cuando presionas el botón, el check se activa y muestra el resumen */
+.control-check:checked ~ .contenido-oculto {
+    display: block;
+}
+
+/* Estilo para la tarjeta del resumen que aparece */
+.resumen-no-violencia {
+    background-color: #ffffff;
+    border-left: 5px solid #28a745;
+    padding: 20px;
+    margin-top: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.resumen-no-violencia h3 {
+    color: #212529;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-size: 22px;
+}
+
+.resumen-no-violencia p, .resumen-no-violencia li {
+    font-size: 16px;
+    color: #495057;
+    line-height: 1.6;
+    font-family: sans-serif;
+}
+
+.resumen-no-violencia ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.resumen-no-violencia li {
+    margin-bottom: 10px;
+}
